@@ -8,3 +8,5 @@ slurm was tested on a lot of operation systems (FreeBSD, OpenBSD, HP-UX, Solaris
 Now i put the sources to Github and changed the build system from autoconf to scons to fix an compile error in Ubuntu's Oneiric distribution. 
 
 A screenshot is available at http://screenshots.debian.net/package/slurm .
+
+Download: https://github.com/mattthias/slurm/wiki/Download
