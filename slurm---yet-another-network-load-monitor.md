@@ -1,5 +1,3 @@
-slurm - yet another network load monitor
-
 slurm started as a FreeBSD port of the Linux ppp link monitor called
 pppstatus by Gabriel Montenegro.
 Hendrik Scholz ripped of the ppp dependent parts and the email checks to turn in into
