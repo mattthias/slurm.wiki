@@ -8,3 +8,5 @@ a generic network load monitor for *BSD, Linux, HP-UX and Solaris.
 slurm was tested on a lot of operation systems (FreeBSD, OpenBSD, HP-UX, Solaris 7/8/9, MicroBSD, DragonFly, GNU/Debian Linux, SuSE 8) but there was no development going on since 2004. 
 
 Now i put the sources to Github and changed the build system from autoconf to scons to fix an compile error in Ubuntu's Oneiric distribution. 
+
+A screenshot is available at http://screenshots.debian.net/package/slurm .
