@@ -9,4 +9,4 @@ Now i put the sources to Github and changed the build system from autoconf to sc
 
 A screenshot is available at http://screenshots.debian.net/package/slurm .
 
-Download: https://github.com/mattthias/slurm/wiki/Download
+Download: https://github.com/mattthias/slurm/downloads
